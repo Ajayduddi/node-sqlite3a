@@ -1,0 +1,25 @@
+{
+  "name": "sqlite3a",
+  "version": "0.0.1",
+  "description": "ODM for SQLite3",
+  "main": "dist/index.js",
+  "homepage": "https://github.com/Ajayduddi/node-sqlite3a",
+  "author": {
+    "name": "Ajay Duddi",
+    "url": "https://github.com/Ajayduddi"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  },
+   "devDependencies": {
+    "eslint": "^9.31.0",
+    "typescript": "^5.8.3"
+  }
+}
